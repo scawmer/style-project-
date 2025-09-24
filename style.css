@@ -1,0 +1,16 @@
+#PARA{
+    color: rgb(38, 26, 143);
+        background-color: rgba(121, 210, 204, 0.345);
+        border: 3px solid black;
+        padding: 10px;
+}
+
+.pink{
+    color: darkmagenta;
+    font-weight: 621;
+}
+
+#purple{
+    color: rgb(202, 51, 157);
+    font-weight: 630;
+}
